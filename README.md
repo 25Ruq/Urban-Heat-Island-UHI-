@@ -21,3 +21,13 @@ It is a climate phenomenon where urban areas experience significantly higher tem
 - And many more!!
 ### How to mesure ? 
 While measuring via in-situ sensors is ideal, limitations in spatial and temporal scalability necessitate the use of satellite thermal infrared sensors. 
+### Case Study: UHI in Riyadh, KSA.
+
+The city had a daytime surface urban cool island (SUCI) and a SUHI at night.
+![2025 UHI Index Intensity Day](<2025 UHI Index Intensity Day.jpg>)
+but human thermal comfort at the street level can still be low due to high solar radiation trapped within unshaded asphalt streets, which creates an incredibly high radiant temperature, forcing extreme heat stress on pedestrians despite what the cooler satellite pixel says.
+
+At night, the thermal relationship between the city and the desert completely reverses, revealing the true Urban Heat Island footprint.
+![LST by Surface Type (Daytime vs. Nighttime)](<Thermal (2018 2025).jpg Change Day to>)
+The surrounding desert soils cool rapidly due to low thermal inertia. Meanwhile, Riyadh’s dense urban core retains a massive thermal load.
+
