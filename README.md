@@ -24,10 +24,10 @@ While measuring via in-situ sensors is ideal, limitations in spatial and tempora
 
 ### Case Study: UHI in Riyadh, KSA.
 The city had a daytime surface urban cool island (SUCI) and a SUHI at night. 
-![2025 UHI Index Intensity Day](Images/map_layers/2025%20UHI%20Index%20Intensity%20Day.jpg)
+![2025 UHI Index Intensity Day](Images/map_layers/img5.png?raw=true)<br>
 but human thermal comfort at the street level can still be low due to high solar radiation trapped within unshaded asphalt streets, which creates an incredibly high radiant temperature, forcing extreme heat stress on pedestrians despite what the cooler satellite pixel says.
 
 At night, the thermal relationship between the city and the desert completely reverses, revealing the true Urban Heat Island footprint.
-![LST by Surface Type (Daytime vs. Nighttime)](Images/Plots/LST%20by%20Surface%20Type%20(Daytime%20vs.%20Nighttime).jpg)
+![LST by Surface Type (Daytime vs. Nighttime)](Images/plots/plot4.png?raw=true)
 The surrounding desert soils cool rapidly due to low thermal inertia. Meanwhile, Riyadh’s dense urban core retains a massive thermal load.
 
